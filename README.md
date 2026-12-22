@@ -48,5 +48,5 @@
 - https://cdn.jsdelivr.net/gh/Payalpatel-wrteam/news_presentation@main/package/41-package.png
 - https://cdn.jsdelivr.net/gh/Payalpatel-wrteam/news_presentation@main/package/42-license.png
 - https://cdn.jsdelivr.net/gh/Payalpatel-wrteam/news_presentation@main/package/43-requirements.png
-- https://cdn.jsdelivr.net/gh/Payalpatel-wrteam/news_presentation@main/package/44-rating-review.png
+- https://cdn.jsdelivr.net/gh/Payalpatel-wrteam/news_presentation@main/package/44-rating-review.gif
 
